@@ -1,0 +1,17 @@
+# IntelliJ / Eclipse
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+
+# Build output
+target/
+out/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
